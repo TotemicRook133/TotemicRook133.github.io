@@ -5,7 +5,7 @@
     summary: "How I built a solar-diesel hybrid microgrid for a remote island.",
     date: "2025-06-20",
     views: 220,
-    tags: ["solar", "energy", "microgrid"],
+    tags: ["solar", "energy", "microgrid", "cooking"],
     thumbnail: "images/porject/solar1.gif",
     file: "posts/solar-project.md"
   },
